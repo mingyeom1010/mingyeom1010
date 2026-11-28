@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hello, I'm Mingyeom!
 
-<!--
-**mingyeom1010/mingyeom1010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student
 
-Here are some ideas to get you started:
+안녕하세요! 한국외국어대학교 컴퓨터공학부에 재학 중인 김민겸입니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+- Hankuk University of Foreign Studies
+- Computer Engineering
+- 3rd Year
+
+## 💻 Skills
+- C++
+- Python
+- HTML / CSS
+- JavaScript
+- PostgreSQL
+
+## 🚀 About Me
+- Learning various programming technologies
+- Interested in software development
+- Exploring my future career path
+
+## 📫 Contact
+- Email: mingyeom1010@hufs.ac.kr
+- Portfolio: https://mingyeom1010.github.io/my-portfolio/
